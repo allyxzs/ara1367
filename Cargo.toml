@@ -1,0 +1,18 @@
+[package]
+name = "ara1367"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 1367 Popular Festivals Archive - local festival records and metadata preservation, no external crates"
+license = "MIT"
+
+[lib]
+name = "ara1367"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara1367"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
