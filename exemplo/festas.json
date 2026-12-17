@@ -1,0 +1,70 @@
+{
+  "records": [
+    {
+      "name": "Festa Inventada da Colheita Verde",
+      "place": "Vila Exemplo",
+      "month": 6,
+      "category": "harvest",
+      "first_recorded": 1987,
+      "media": 24,
+      "sources": 4,
+      "description": "Fictional harvest celebration invented for this demo archive.",
+      "consent": true
+    },
+    {
+      "name": "Mostra Fictícia de Rua",
+      "place": "Bairro Modelo",
+      "month": 2,
+      "category": "street",
+      "first_recorded": 2005,
+      "media": 3,
+      "sources": 1,
+      "description": "Invented street showcase used only as example metadata.",
+      "consent": true
+    },
+    {
+      "name": "Encontro Imaginado de Violeiros",
+      "place": "Praça Central Fictícia",
+      "month": 9,
+      "category": "music",
+      "first_recorded": 0,
+      "media": 0,
+      "sources": 1,
+      "description": "",
+      "consent": false
+    },
+    {
+      "name": "Feira Inventada de Artesanato",
+      "place": "Vila Exemplo",
+      "month": 11,
+      "category": "craft",
+      "first_recorded": 2012,
+      "media": 8,
+      "sources": 2,
+      "description": "Fictional craft fair record with consent still pending.",
+      "consent": false
+    },
+    {
+      "name": "festa inventada da colheita verde",
+      "place": "vila exemplo",
+      "month": 6,
+      "category": "harvest",
+      "first_recorded": 1990,
+      "media": 2,
+      "sources": 0,
+      "description": "Fictional duplicate record kept to show duplicate detection.",
+      "consent": true
+    },
+    {
+      "name": "Celebração Fictícia do Rio",
+      "place": "Margem Modelo",
+      "month": 0,
+      "category": "food",
+      "first_recorded": 1975,
+      "media": 1,
+      "sources": 2,
+      "description": "",
+      "consent": true
+    }
+  ]
+}
